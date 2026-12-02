@@ -1,26 +1,16 @@
-# CarePlus Medical — website starter
+# CarePlus Medical — updated website
 
-A responsive, single-page healthcare website inspired by the reference image. Built with plain HTML, CSS, and JavaScript — no framework, build step, or paid hosting required.
+Responsive multi-page healthcare website built with HTML, CSS, and JavaScript.
 
-## Preview locally
-Open `index.html` in a browser. An internet connection is needed for the Google font and remote Unsplash photos.
+Pages included:
+- index.html — homepage with three featured blog posts
+- about.html — company information page
+- blog.html — full blog listing
+- blog-heart-health.html, blog-family-wellness.html, blog-preventive-care.html — individual articles
+- privacy-policy.html and terms-of-use.html — editable starter pages
+- style.css — responsive styles and CSS animations
+- script.js — navigation and demo appointment form
 
-## Publish free with GitHub Pages
-1. Sign in or create a free account at https://github.com.
-2. Create a new **public** repository, for example `careplus-medical`.
-3. Upload `index.html`, `style.css`, `script.js`, and `README.md` to the repository's root (the top level).
-4. Open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select branch **main** and folder **/(root)**, then click **Save**.
-7. Wait a minute or two. GitHub will show your public website URL in the Pages section, usually `https://YOUR-USERNAME.github.io/careplus-medical/`.
+To update an existing GitHub Pages site: upload every file from this folder into the top level of your repository. Replace the existing index.html, style.css, and script.js with these updated versions, and add all new HTML pages. Commit the changes. GitHub Pages republishes automatically.
 
-## Before sharing
-- Replace the demo clinic name, email address, text, and service details with your own.
-- The appointment form is a front-end demo only. It does not transmit or store submissions. Connect a real, privacy-appropriate booking backend before accepting patient information.
-- Use your own approved clinic photos and confirm you have permission to publish them. The current photos are remote Unsplash images and need an internet connection.
-- Do not collect patient medical details through an unconfigured demo form.
-
-## Customize
-- Colors, spacing, layout, and mobile styles are in `style.css`.
-- Page content and sections are in `index.html`.
-- Menu and demo form behavior are in `script.js`.
+The appointment form is a demo only and does not send or store submissions. Privacy and terms pages are starter copy, not legal advice. Replace sample business details and review all content before using for a real clinic. External fonts and photos need an internet connection.
