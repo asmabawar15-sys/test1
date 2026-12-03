@@ -29,3 +29,50 @@ footer{display:grid;grid-template-columns:1.5fr 1fr 1fr;column-gap:45px;row-gap:
 @media(max-width:850px){.about-story{gap:40px}.blog-grid{gap:12px}.blog-card-copy{padding:17px}}
 @media(max-width:620px){.blog-grid{grid-template-columns:1fr}.blog-card img,.blog-grid-page .blog-card img{height:220px}.inner-hero{padding:75px 25px}.about-story{grid-template-columns:1fr;gap:40px}.values-grid{grid-template-columns:1fr}.values-section .section{padding:70px 24px}.article-page{padding:45px 22px 75px}.article-hero-image{height:250px}.legal-page{padding:45px 22px 75px}.blog-note{margin:0 22px 70px}footer{grid-template-columns:1fr 1fr;column-gap:22px;padding:32px 24px}.footer-main{grid-column:1/-1}.footer-bottom{flex-direction:column;gap:8px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Expanded footer navigation */
+footer{grid-template-columns:1.35fr 1fr 1.1fr 1.2fr;column-gap:34px}
+.footer-tagline{font-size:10px;color:#d1e5df!important;margin-top:7px!important}
+.footer-links a{line-height:1.5}
+.footer-bottom{grid-column:1/-1;align-items:center}
+.back-to-top{color:#d1e5df;font-size:10px;font-weight:700;transition:color .2s,transform .2s}
+.back-to-top:hover{color:#fff;transform:translateY(-2px)}
+/* Accessible skip link */
+.skip-link{position:absolute;left:12px;top:-60px;z-index:1000;background:#fff;color:var(--deep);padding:12px 16px;border-radius:4px;box-shadow:0 4px 18px #102f3025}
+.skip-link:focus{top:12px}
+/* Motion and interaction polish */
+@keyframes floatSoft{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes fadeSlideUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes shimmerLine{0%{background-position:100% 0}100%{background-position:-100% 0}}
+.hero-badge{animation:riseIn .9s .25s ease both,floatSoft 5s 1.2s ease-in-out infinite}
+.brand-mark{transition:transform .25s ease,box-shadow .25s ease}
+.brand:hover .brand-mark{transform:rotate(-9deg) scale(1.06);box-shadow:0 5px 15px #2d9b9c30}
+.nav a:not(.nav-cta){transition:color .2s ease,transform .2s ease}
+.nav a:not(.nav-cta):hover{transform:translateY(-2px)}
+.nav .nav-cta,.button{transition:transform .22s ease,box-shadow .22s ease,background .22s ease}
+.nav .nav-cta:hover,.button:hover{box-shadow:0 9px 22px #173f4326}
+.blog-card,.department-card,.service-card,.values-grid article{will-change:transform}
+.blog-card img{transition:transform .65s cubic-bezier(.2,.7,.2,1),filter .4s ease}
+.blog-card:hover img{filter:saturate(1.08)}
+.about-image img{transition:transform .7s ease}
+.about-image{overflow:visible}
+.about-image:hover img{transform:scale(1.015)}
+.reveal-on-scroll{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--reveal-delay,0ms)}
+.reveal-on-scroll.is-visible{opacity:1;transform:translateY(0)}
+.info-page h2{padding-top:3px}
+.info-page a:not(.back-link){color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+.info-page a:not(.back-link):hover{color:var(--deep)}
+@media(max-width:850px){
+  footer{grid-template-columns:1fr 1fr;column-gap:28px}
+}
+@media(max-width:620px){
+  footer{grid-template-columns:1fr 1fr;row-gap:25px}
+  .footer-main{grid-column:1/-1}
+  .footer-bottom{grid-column:1/-1}
+  .back-to-top{align-self:flex-start}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-badge{animation:none}
+  .reveal-on-scroll{opacity:1;transform:none;transition:none}
+}

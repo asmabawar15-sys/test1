@@ -1,16 +1,20 @@
 # CarePlus Medical — updated website
 
-Responsive multi-page healthcare website built with HTML, CSS, and JavaScript.
+Responsive multi-page healthcare demo built with HTML, CSS, and JavaScript.
 
-Pages included:
-- index.html — homepage with three featured blog posts
-- about.html — company information page
-- blog.html — full blog listing
-- blog-heart-health.html, blog-family-wellness.html, blog-preventive-care.html — individual articles
-- privacy-policy.html and terms-of-use.html — editable starter pages
-- style.css — responsive styles and CSS animations
-- script.js — navigation and demo appointment form
+## Pages
+- `index.html` — homepage
+- `about.html` — company information
+- `blog.html` — blog listing
+- `blog-heart-health.html`, `blog-family-wellness.html`, `blog-preventive-care.html` — articles
+- `faq.html` — frequently asked questions
+- `privacy-policy.html` — privacy information starter page
+- `terms-of-use.html` — terms starter page
+- `medical-disclaimer.html` — medical information disclaimer
+- `accessibility.html` — accessibility statement
+- `style.css` and `script.js` — shared design and interactions
 
-To update an existing GitHub Pages site: upload every file from this folder into the top level of your repository. Replace the existing index.html, style.css, and script.js with these updated versions, and add all new HTML pages. Commit the changes. GitHub Pages republishes automatically.
+## Publish on GitHub Pages
+Upload **all files inside this folder** to the top level of your GitHub repository. Make sure the homepage is named exactly `index.html`. Replace existing files with the updated versions, add the new pages, and commit the changes. GitHub Pages will rebuild the site automatically.
 
-The appointment form is a demo only and does not send or store submissions. Privacy and terms pages are starter copy, not legal advice. Replace sample business details and review all content before using for a real clinic. External fonts and photos need an internet connection.
+The appointment form is a demo and does not send or store submissions. Update placeholder contact information and review all policy text before using this as a real clinic website. External fonts and images require an internet connection.

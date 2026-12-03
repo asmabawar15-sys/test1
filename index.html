@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to content</a>
   <div class="announcement"><span class="pulse"></span> Here for your health, every step of the way <a href="#appointment">Book a visit <span aria-hidden="true">↗</span></a></div>
   <header class="site-header">
     <a class="brand" href="#" aria-label="CarePlus Medical home">
@@ -23,7 +24,7 @@
     </nav>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero" id="home">
       <div class="hero-photo" role="img" aria-label="Doctor talking with a patient"></div>
       <div class="hero-shade"></div>
@@ -89,7 +90,39 @@
 
     <section class="contact section" id="contact"><div><span class="eyebrow">WE’RE HERE TO HELP</span><h2>Have a question?<br><em>Let’s talk.</em></h2></div><div class="contact-details"><p>Reach out to learn more about our services and how we can support your health.</p><a href="mailto:hello@careplus.example">hello@careplus.example ↗</a><span>Replace this demo email with your clinic’s contact details.</span></div></section>
   </main>
-  <footer><div class="footer-main"><a class="brand footer-brand" href="index.html"><span class="brand-mark">✚</span><span>careplus<span class="brand-light"> medical</span></span></a><p>Compassionate care for you and your family.</p></div><div class="footer-links"><strong>Explore</strong><a href="about.html">About us</a><a href="blog.html">Health journal</a><a href="#departments">Departments</a><a href="#services">Services</a></div><div class="footer-links"><strong>Information</strong><a href="privacy-policy.html">Privacy policy</a><a href="terms-of-use.html">Terms of use</a><a href="#contact">Contact</a></div><div class="footer-bottom"><span>© <span id="year"></span> CarePlus Medical. Demo website.</span><span>Made with care.</span></div></footer>
+  <footer>
+  <div class="footer-main">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark">✚</span><span>careplus<span class="brand-light"> medical</span></span></a>
+    <p>Compassionate care for you and your family.</p>
+    <p class="footer-tagline">Good medicine. Genuine connection.</p>
+  </div>
+  <div class="footer-links">
+    <strong>Explore</strong>
+    <a href="index.html">Home</a>
+    <a href="about.html">About us</a>
+    <a href="blog.html">Health journal</a>
+    <a href="index.html#departments">Departments</a>
+    <a href="index.html#services">Services</a>
+  </div>
+  <div class="footer-links">
+    <strong>Get in touch</strong>
+    <a href="index.html#appointment">Request an appointment</a>
+    <a href="index.html#contact">Contact us</a>
+    <a href="mailto:hello@careplus.example">Email CarePlus</a>
+    <a href="faq.html">Frequently asked questions</a>
+  </div>
+  <div class="footer-links">
+    <strong>Policies & information</strong>
+    <a href="privacy-policy.html">Privacy policy</a>
+    <a href="terms-of-use.html">Terms of use</a>
+    <a href="medical-disclaimer.html">Medical disclaimer</a>
+    <a href="accessibility.html">Accessibility statement</a>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> CarePlus Medical. Demo website.</span>
+    <a href="index.html#home" class="back-to-top">Back to top ↑</a>
+  </div>
+</footer>
   <script src="script.js"></script>
 </body>
 </html>
